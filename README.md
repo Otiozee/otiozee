@@ -2,150 +2,65 @@
 
 # Zed
 
-**Engineer • Systems Builder • Problem Solver**
+**Software Engineer · Systems Builder · Problem Solver**
 
-Software developer focused on systems architecture, performance-critical engineering, and scalable infrastructure.
-Currently building production-grade tools in Go.
+I design and build practical software—from developer tools and AI-powered products to systems shaped by real-world workflows. I care about clear architecture, reliable behavior, and making useful things that hold up beyond the demo.
 
-<br/>
-
-</div>
-
----
-
-<br/>
-
-<div align="center">
-
-## About
-
-I build systems where correctness, performance, and structure matter. Not just code that works—systems that hold up when things get messy.
-
-**Engineering-focused** • **Architecture-first** • **Reliability-driven**
-
-<br/>
+[GitHub](https://github.com/Otiozee) · [Website](https://zedick-otokpa.netlify.app) · [Email](mailto:zedbet9@gmail.com)
 
 </div>
 
 ---
 
-<br/>
+## Featured projects
 
-<div align="center">
+### [Symto AI Buddy](https://github.com/Otiozee/symto-ai-buddy)
+A safety-first symptom guidance app that helps people organize what they’re experiencing, screen for common urgency signals, and find an appropriate next step. Built with React and TypeScript, with Supabase authentication and server-side AI integration.
 
-## Featured Work
+> Symto provides informational guidance, not diagnosis or medical advice. It is not a substitute for professional care.
 
-</div>
+### [Simple Emailer](https://github.com/Otiozee/simple-emailer)
+A lightweight Python CLI, with an optional local web interface, for sending plain-text email through an existing SMTP account. Includes provider-aware setup, secure interactive credential prompts, dry-run previews, and support for attachments.
 
-<br/>
+### Flood IDF Tool
+A flood-prediction system for Makurdi combining long-term rainfall-intensity modelling, NASA GPM satellite data, and climate-adjusted predictions across API, CLI, and dashboard interfaces.
 
-<table align="center" width="100%" border="0" cellspacing="0" cellpadding="0">
-  <tr>
-    <td width="33%" valign="top">
-      <div align="center">
-        <h4>Civil Engineering System</h4>
-        <sub>RCC design (beams, slabs, columns, footings) with Eurocode & BS8110 integration and material estimation engine. Built for real-world construction workflows.</sub>
-        <br/><br/>
-      </div>
-    </td>
-    <td width="33%" valign="top">
-      <div align="center">
-        <h4>Flood IDF Tool</h4>
-        <sub>A flood-prediction system for Makurdi combining long-term rainfall intensity modelling, NASA GPM satellite data, and climate-adjusted predictions across API, CLI, and dashboard interfaces.</sub>
-        <br/><br/>
-      </div>
-    </td>
-    <td width="33%" valign="top">
-      <div align="center">
-        <h4>Workplace Pro</h4>
-        <sub>A secure, local-first Electron workspace with personal and organisation onboarding, isolated channels, participant-only messaging, role-based announcements, and explicit consent for native capabilities.</sub>
-        <br/><br/>
-      </div>
-    </td>
-    <td width="35%" valign="top">
-      <div align="center">
-        <h4><a href="https://github.com/Otiozee/L2E_01Edu/tree/main/Imperative/go-reloaded">Text Processing Engine</a></h4>
-        <sub>Multi-stage text transformation pipeline with tokenization, custom modifiers (hex, binary), and punctuation normalization. Designed with compiler-like architecture.</sub>
-        <br/><br/>
-      </div>
-    </td>
-    <td width="35%" valign="top">
-      <div align="center">
-        <h4><a href="https://github.com/Otiozee/L2E_01Edu/tree/main/Imperative/askey">ASCII Art Engine</a></h4>
-        <sub>Modular ASCII rendering system with FIGlet banner support, ANSI colors, and alignment modes. Built as both CLI application and reusable Go library.</sub>
-        <br/><br/>
-      </div>
-    </td>
-  </tr>
-</table>
+### Civil Engineering System
+A reinforced-concrete design and material-estimation tool covering beams, slabs, columns, and footings, with Eurocode and BS 8110 integration for practical construction workflows.
 
-<br/>
+### Workplace Pro
+A local-first Electron workspace with personal and organisation onboarding, isolated channels, participant-only messaging, role-based announcements, and explicit consent for notifications.
+
+### [Text Processing Engine](https://github.com/Otiozee/L2E_01Edu/tree/main/Imperative/go-reloaded)
+A multi-stage text transformation pipeline with tokenization, custom hexadecimal and binary modifiers, and punctuation normalization, organized around a compiler-inspired architecture.
+
+### [ASCII Art Engine](https://github.com/Otiozee/L2E_01Edu/tree/main/Imperative/askey)
+A modular ASCII rendering tool with FIGlet banner support, ANSI colors, and alignment modes, available as both a CLI and a reusable Go library.
 
 ---
-
-<br/>
-
-<div align="center">
 
 ## Technology
 
-<br/>
+I work across languages and tools, choosing what fits the problem:
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white)
-
-<br/>
-
-Environment: **Linux** • **CLI** • **Git** • **VS Code**
-
-<br/>
-
-</div>
+- **Languages:** Go, TypeScript, Python, C, Rust, Shell
+- **Frontend:** React, Tailwind CSS
+- **Backend and services:** Supabase, APIs, SMTP
+- **Daily tools:** Linux, CLI, Git, VS Code
 
 ---
 
-<br/>
+## How I approach engineering
 
-<div align="center">
-
-## Engineering Philosophy
-
-```
-If it's confusing    →  Simplify it
-If it breaks         →  Redesign it  
-If it scales poorly  →  Restructure it
-```
-
-Most code runs. Mine holds up.
-
-<br/>
-
-</div>
+- Make complex things easier to understand and maintain.
+- Treat correctness, security, and reliability as product features.
+- Prefer solutions that fit real workflows over complexity for its own sake.
+- Revisit designs when the requirements or scale change.
 
 ---
 
-<br/>
+## Get in touch
 
-<div align="center">
-
-## Get in Touch
-
-<br/>
-
-<a href="mailto:zedbet9@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=mail.ru&logoColor=white" height="36"/>
-</a>
-
-<a href="https://github.com/otiozee">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="36"/>
-</a>
-<a href="https://zedick-otokpa.netlify.app" target="_blank">
-  <img src="https://img.shields.io/badge/Profile-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" height="36"/>
-</a>
-
-<br/>
-
-</div>
+- **Email:** [zedbet9@gmail.com](mailto:zedbet9@gmail.com)
+- **GitHub:** [github.com/Otiozee](https://github.com/Otiozee)
+- **Website:** [zedick-otokpa.netlify.app](https://zedick-otokpa.netlify.app)
