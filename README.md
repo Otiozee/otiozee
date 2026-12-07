@@ -4,9 +4,9 @@
 
 **Software Engineer · Systems Builder · Problem Solver**
 
-I design and build practical software—from developer tools and AI-powered products to systems shaped by real-world workflows. I care about clear architecture, reliable behavior, and making useful things that hold up beyond the demo.
+I design and build practical software from developer tools and AI-powered products to systems shaped by real-world workflows. I care about clear architecture, reliable behavior, and making useful things that hold up beyond the demo.
 
-[GitHub](https://github.com/Otiozee) · [Website](https://zedick-otokpa.netlify.app) · [Email](mailto:zedbet9@gmail.com)
+[GitHub](https://github.com/Otiozee) · [Profile](https://zedick-otokpa.netlify.app) · [Email](mailto:zedbet9@gmail.com)
 
 </div>
 
@@ -63,4 +63,4 @@ I work across languages and tools, choosing what fits the problem:
 
 - **Email:** [zedbet9@gmail.com](mailto:zedbet9@gmail.com)
 - **GitHub:** [github.com/Otiozee](https://github.com/Otiozee)
-- **Website:** [zedick-otokpa.netlify.app](https://zedick-otokpa.netlify.app)
+- **Profile:** [zedick-otokpa.netlify.app](https://zedick-otokpa.netlify.app)
